@@ -1766,6 +1766,7 @@ pl:
         edit: Edytuj
       footer:
         cc_by_license: Licencja Creative Commons
+        current_organization_img: "%{organization} (Powrót)"
         data_consent_settings: Ustawienia Cookie
         help: Pomoc
         decidim_logo: Logo Decidim
